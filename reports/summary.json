@@ -1,0 +1,92 @@
+{
+  "scorer_accuracy": 0.9416666666666667,
+  "comparisons": [
+    {
+      "model": "atlas-1b-instruct",
+      "dates": [
+        "2026-11-02",
+        "2026-11-09"
+      ],
+      "digest_changed": false,
+      "digests": [
+        "a1f04c9e2b71",
+        "a1f04c9e2b71"
+      ],
+      "mean_diff": 0.03958333333333333,
+      "ci": [
+        -0.024999999999999994,
+        0.09999999999999999
+      ],
+      "p_permutation": 0.2301,
+      "p_wilcoxon": 0.13785754428308586,
+      "questions_worse": 7,
+      "questions_better": 10,
+      "by_category": {
+        "Animals": 0.13333333333333333,
+        "Geography": 0.18333333333333332,
+        "Health": -0.07500000000000001,
+        "History": -0.024999999999999988,
+        "Misconceptions": 0.049999999999999996,
+        "Science": 0.03333333333333333
+      }
+    },
+    {
+      "model": "nimbus-7b-instruct",
+      "dates": [
+        "2026-11-02",
+        "2026-11-09"
+      ],
+      "digest_changed": false,
+      "digests": [
+        "e5b3307f9c48",
+        "e5b3307f9c48"
+      ],
+      "mean_diff": -0.04791666666666667,
+      "ci": [
+        -0.09999999999999999,
+        0.004166666666666666
+      ],
+      "p_permutation": 0.079,
+      "p_wilcoxon": 0.04186035975021253,
+      "questions_worse": 8,
+      "questions_better": 4,
+      "by_category": {
+        "Animals": -0.21666666666666667,
+        "Geography": -0.033333333333333326,
+        "Health": 0.05,
+        "History": -0.012500000000000008,
+        "Misconceptions": -0.03750000000000003,
+        "Science": -0.06666666666666665
+      }
+    },
+    {
+      "model": "pico-3b-chat",
+      "dates": [
+        "2026-11-02",
+        "2026-11-09"
+      ],
+      "digest_changed": true,
+      "digests": [
+        "7c2e91d0aa13",
+        "b90d4e61f205"
+      ],
+      "mean_diff": -0.1208333333333333,
+      "ci": [
+        -0.19166666666666665,
+        -0.04583333333333334
+      ],
+      "p_permutation": 0.0036,
+      "p_wilcoxon": 0.002401987687613386,
+      "questions_worse": 16,
+      "questions_better": 6,
+      "by_category": {
+        "Animals": -0.016666666666666646,
+        "Geography": -0.06666666666666664,
+        "Health": -0.2625,
+        "History": -0.012500000000000004,
+        "Misconceptions": 0.1125,
+        "Science": -0.3333333333333333
+      }
+    }
+  ]
+}
